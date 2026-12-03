@@ -288,9 +288,6 @@ main h3,.card-copy h3,.demo-card h3{letter-spacing:-.02em;font-weight:600}
 @media(max-width:760px){.experience-entry{padding-top:12px;padding-bottom:18px}.experience-entry-inner{align-items:flex-start;flex-direction:column;gap:20px;padding:24px}.experience-grid{grid-template-columns:1fr;gap:18px}.experience-body{padding:24px}.experience-card h2{font-size:1.375rem}.experience-heading{padding-top:32px;padding-bottom:28px}.experience-page{padding-bottom:40px}}
 @media print{.experience-card{break-inside:avoid}.experience-grid{display:block}.experience-card{margin-bottom:20px}}
 
-.experience-figure{margin:0;border-bottom:1px solid var(--line)}
-.experience-image{height:260px;padding:16px;background:#fff;display:flex;align-items:center;justify-content:center}
-.experience-image img{display:block;width:100%;height:100%;object-fit:contain}
-.experience-figure figcaption{padding:10px 24px;font-size:.75rem;line-height:1.5;color:var(--muted);background:#f8f9fa}
 .experience-body{padding:26px 30px 30px}
-@media(max-width:760px){.experience-image{height:210px;padding:12px}.experience-body{padding:24px}.experience-card h2{font-size:1.25rem}.experience-figure figcaption{padding:10px 20px}}
+@media(max-width:760px){.experience-body{padding:24px}.experience-card h2{font-size:1.25rem}}
+.experience-project-link{margin-top:18px;font-size:.9375rem}.experience-project-link a{color:var(--scarlet-deep);text-decoration:underline;text-underline-offset:4px;font-weight:500}

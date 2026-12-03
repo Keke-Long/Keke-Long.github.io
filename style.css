@@ -262,3 +262,35 @@ main h3,.card-copy h3,.demo-card h3{letter-spacing:-.02em;font-weight:600}
 .research-section .research-figure--diagram{padding:10px}
 .research-section .research-figure img{display:block;width:100%;height:100%;object-fit:contain}
 .research-section .research-figure--photo img{object-fit:cover;object-position:center 56%}
+
+/* Previous project experience: a homepage entry and four readable project modules. */
+.experience-entry{padding-top:16px;padding-bottom:24px}
+.experience-entry-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:28px 32px;border:1px solid var(--line);border-left:3px solid var(--scarlet)}
+.experience-entry .section-heading{margin:0}
+.experience-entry .section-heading h2{font-size:clamp(1.5rem,2.2vw,1.875rem);margin-bottom:10px}
+.experience-entry .section-heading h2:before{display:none}
+.experience-entry p{font-size:1rem;line-height:1.6}
+.experience-entry .button{flex-shrink:0;white-space:nowrap}
+.experience-page{padding-bottom:64px}
+.experience-heading{padding-top:48px;padding-bottom:36px}
+.experience-heading h1{margin:12px 0 16px}
+.experience-heading>p:not(.eyebrow){font-size:1.0625rem}
+.experience-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.experience-card{min-width:0;border:1px solid var(--line);border-top:3px solid var(--scarlet);padding:0;background:#fff;overflow:hidden}
+.experience-card h2{font-size:1.375rem;font-weight:600;letter-spacing:-.025em;line-height:1.3;margin:0 0 18px}
+.experience-meta{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 18px;margin-bottom:18px;font-size:.875rem;line-height:1.55}
+.experience-role{font-weight:600;color:var(--scarlet-deep)}
+.experience-period{color:var(--muted)}
+.experience-description{font-size:1rem;line-height:1.75;color:#40464e}
+.join-page .page-heading .experience-join-link{margin-top:16px;font-size:1rem}
+.experience-join-link a{text-decoration:underline;text-underline-offset:4px;color:var(--ink)}
+@media(min-width:761px) and (max-width:1000px){.header-inner{gap:16px}#navigation{gap:16px}.identity-text>span{max-width:235px;font-size:.8125rem}}
+@media(max-width:760px){.experience-entry{padding-top:12px;padding-bottom:18px}.experience-entry-inner{align-items:flex-start;flex-direction:column;gap:20px;padding:24px}.experience-grid{grid-template-columns:1fr;gap:18px}.experience-body{padding:24px}.experience-card h2{font-size:1.375rem}.experience-heading{padding-top:32px;padding-bottom:28px}.experience-page{padding-bottom:40px}}
+@media print{.experience-card{break-inside:avoid}.experience-grid{display:block}.experience-card{margin-bottom:20px}}
+
+.experience-figure{margin:0;border-bottom:1px solid var(--line)}
+.experience-image{height:260px;padding:16px;background:#fff;display:flex;align-items:center;justify-content:center}
+.experience-image img{display:block;width:100%;height:100%;object-fit:contain}
+.experience-figure figcaption{padding:10px 24px;font-size:.75rem;line-height:1.5;color:var(--muted);background:#f8f9fa}
+.experience-body{padding:26px 30px 30px}
+@media(max-width:760px){.experience-image{height:210px;padding:12px}.experience-body{padding:24px}.experience-card h2{font-size:1.25rem}.experience-figure figcaption{padding:10px 20px}}
